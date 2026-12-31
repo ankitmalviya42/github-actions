@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "byeeeee"
-        run: echo "bye second workflow hbyeello "
+        run: echo "bye second workflow"
