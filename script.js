@@ -1,1 +1,1 @@
-console.log("this is a script
+console.log("this is a script file")

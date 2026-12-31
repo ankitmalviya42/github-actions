@@ -7,4 +7,4 @@ jobs:
       - name: Hello Github Action
         run: echo "hello this is first workflow in github"
       - name: Bye Github Action
-        run: echo "Bye Github Action" 
+        run: echo "Bye Github Action"
