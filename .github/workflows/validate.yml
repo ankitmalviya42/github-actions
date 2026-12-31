@@ -13,3 +13,6 @@ jobs:
 
       - name: validate-js-file
         run: test -f script.js
+
+      - name: check-file-script
+        run: node --check script.js
